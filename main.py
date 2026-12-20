@@ -1,14 +1,14 @@
 """Houseplant one-liner entry for make.fun.
 
-Writes a single line — told from the point of view of the neglected
-houseplant watching its replacement get the good spot — to
-/output/entry.txt, subject to the bounty gate of 1-160 characters
-on exactly one line.
+Writes a single line — told from the point of view of a houseplant
+mislabeled "basil" and repeatedly pinched for pesto until it stops
+making leaves — to /output/entry.txt, subject to the bounty gate
+of 1-160 characters on exactly one line.
 """
 
 import os
 
-LINE = "The new plant gets the window, the misting, and a name; I get turned toward the wall when guests come."
+LINE = "You labeled my pot \"basil\" and keep pinching me for pesto; I have stopped making leaves."
 OUTPUT_PATH = "/output/entry.txt"
 MIN_LENGTH = 1
 MAX_LENGTH = 160
